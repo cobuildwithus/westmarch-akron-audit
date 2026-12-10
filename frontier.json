@@ -1,0 +1,12 @@
+{
+  "slug": "akron-audit",
+  "nodeId": "akron-audit",
+  "title": "Akron spending audit",
+  "shortLabel": "Akron audit",
+  "question": "Where does Akron's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-akron-audit",
+  "benchmarkToolsSha": null
+}
